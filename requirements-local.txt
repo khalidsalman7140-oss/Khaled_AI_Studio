@@ -1,0 +1,4 @@
+# للتشغيل على الكمبيوتر المحلي (يتطلب كرت شاشة NVIDIA + برنامج ffmpeg مثبت)
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch>=2.4.0
+-r requirements.txt
